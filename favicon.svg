@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ER monogram">
+    <rect width="64" height="64" rx="10" fill="#f7f5f0"/>
+    <text
+        x="32"
+        y="43"
+        fill="#1d1d1b"
+        font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
+        font-size="38"
+        font-weight="650"
+        letter-spacing="-2"
+        text-anchor="middle">ER</text>
+</svg>
